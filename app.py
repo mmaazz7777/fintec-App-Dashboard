@@ -372,12 +372,5 @@ with tab4:
     else:
         st.info("Enter your current holdings above to calculate trades.")
 
-# --------------------------------------------------------------------------
-# Disclaimer
-# --------------------------------------------------------------------------
-st.divider()
-st.caption(
-    "⚠️ Disclaimer: This tool is for educational purposes only and does not constitute financial advice. "
-    "Assumptions are simplified and past or simulated results do not guarantee future performance. "
     "Consult a licensed financial advisor before investing."
 )
